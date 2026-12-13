@@ -1,0 +1,52 @@
+{
+  "background_color": "hsv(222, 64%, 16%)",
+  "description": "Paheliyan aur GK Bollywood quiz wala game",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Quiz Wala",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Quiz",
+  "start_url": "/",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://tiiny.host/c-ui/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://tiiny.host/assets/logo-purple-bg.png",
+      "type": "image/png",
+      "sizes": "1501x1501",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 1501,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://black-miguela-15.tiiny.site/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "./"
+}
