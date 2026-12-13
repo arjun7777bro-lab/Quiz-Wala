@@ -1,9 +1,0 @@
-{
-  "name": "Quiz Wala",
-  "short_name": "Quiz Wala",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#1e1b4b",
-  "description": "Quiz Wala - Interactive Quiz Game"
-}
