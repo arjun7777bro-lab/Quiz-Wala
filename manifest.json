@@ -1,0 +1,17 @@
+{
+  "name": "Quiz Wala - Brain & Filmy Game",
+  "short_name": "Quiz Wala",
+  "description": "Fun brain and filmy quiz game",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e1b4b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3407/3407024.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
